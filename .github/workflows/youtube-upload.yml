@@ -18,7 +18,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # 順番待ちのあいだに前の実行が結果を記録している場合があるので、必ず最新の main を取る
+      # (push 時点のコミットのままだと、処理済みの指示ファイルをもう一度アップロードしてしまう)
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
