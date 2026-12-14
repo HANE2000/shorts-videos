@@ -1,0 +1,17 @@
+{
+  "video": "videos/coding/perf-03-baseline-profiles.mp4",
+  "title": "Baseline Profilesで初回から速く|1分コーディング解説 #31",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第31回です(パフォーマンス編)。\n\n出典(Android Developers):\nhttps://developer.android.com/topic/performance/baselineprofiles/overview\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "Baseline Profiles",
+    "起動時間",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

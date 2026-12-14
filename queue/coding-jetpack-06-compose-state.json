@@ -1,0 +1,17 @@
+{
+  "video": "videos/coding/jetpack-06-compose-state.mp4",
+  "title": "Composeの状態とremember|1分コーディング解説 #22",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第22回です(Jetpack編)。\n\n出典(Android Developers):\nhttps://developer.android.com/develop/ui/compose/state\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #Jetpack",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "Jetpack Compose",
+    "remember",
+    "状態",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

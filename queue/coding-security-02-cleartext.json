@@ -1,0 +1,17 @@
+{
+  "video": "videos/coding/security-02-cleartext.mp4",
+  "title": "HTTPが既定で使えない理由|1分コーディング解説 #24",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第24回です(セキュリティ編)。\n\n出典(Android Developers):\nhttps://developer.android.com/privacy-and-security/risks/cleartext-communications\nhttps://developer.android.com/privacy-and-security/security-config\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #セキュリティ",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "セキュリティ",
+    "HTTPS",
+    "ネットワーク セキュリティ構成",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

@@ -1,0 +1,17 @@
+{
+  "video": "videos/coding/security-05-permissions.mp4",
+  "title": "権限は使うときに頼む|1分コーディング解説 #27",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第27回です(セキュリティ編)。\n\n出典(Android Developers):\nhttps://developer.android.com/training/permissions/requesting\nhttps://developer.android.com/guide/topics/permissions/overview\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #セキュリティ",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "セキュリティ",
+    "権限",
+    "パーミッション",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

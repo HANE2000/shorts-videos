@@ -1,0 +1,17 @@
+{
+  "video": "videos/coding/perf-05-startup.mp4",
+  "title": "コールド・ウォーム・ホットスタート|1分コーディング解説 #33",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第33回です(パフォーマンス編)。\n\n出典(Android Developers):\nhttps://developer.android.com/topic/performance/issues/launch-time\nhttps://developer.android.com/google/play/vitals/launch-time\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "起動時間",
+    "コールドスタート",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

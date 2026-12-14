@@ -1,0 +1,17 @@
+{
+  "video": "videos/coding/perf-04-r8.mp4",
+  "title": "R8は何をしているのか|1分コーディング解説 #32",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第32回です(パフォーマンス編)。\n\n出典(Android Developers):\nhttps://developer.android.com/topic/performance/app-optimization/enable-app-optimization\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "R8",
+    "難読化",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

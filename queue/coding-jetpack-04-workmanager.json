@@ -1,0 +1,16 @@
+{
+  "video": "videos/coding/jetpack-04-workmanager.mp4",
+  "title": "WorkManagerを使うのはどんなとき?|1分コーディング解説 #20",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第20回です(Jetpack編)。\n\n出典(Android Developers):\nhttps://developer.android.com/develop/background-work/background-tasks/persistent\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #Jetpack",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "WorkManager",
+    "バックグラウンド処理",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}
