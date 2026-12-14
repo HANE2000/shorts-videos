@@ -1,0 +1,17 @@
+{
+  "video": "videos/coding/arch-02-no-data-in-activity.mp4",
+  "title": "Activityにデータを持たせてはいけない理由|1分コーディング解説 #2",
+  "description": "Androidアプリのアーキテクチャを、1本1概念・約1分で確かめ直すシリーズの第2回です。\n\n出典(Android Developers):\nhttps://developer.android.com/topic/architecture\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #MVVM",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "MVVM",
+    "アーキテクチャ",
+    "ViewModel",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}
