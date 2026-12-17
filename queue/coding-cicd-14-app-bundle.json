@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/cicd-14-app-bundle.mp4",
+  "title": "PlayにはApp Bundleで上げる|1分コーディング解説 #48",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第48回です(CI/CD編)。\n\n出典:\nhttps://developer.android.com/guide/app-bundle\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #CICD",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "CI/CD",
+    "Android App Bundle",
+    "AAB",
+    "Google Play",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

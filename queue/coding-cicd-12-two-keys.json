@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/cicd-12-two-keys.mp4",
+  "title": "鍵は2本ある|1分コーディング解説 #46",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第46回です(CI/CD編)。\n\n出典:\nhttps://developer.android.com/studio/publish/app-signing\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #CICD",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "CI/CD",
+    "アプリ署名",
+    "Play App Signing",
+    "アップロード鍵",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

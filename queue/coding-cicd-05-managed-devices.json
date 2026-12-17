@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/cicd-05-managed-devices.mp4",
+  "title": "CIのエミュレータはGradleに任せる|1分コーディング解説 #39",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第39回です(CI/CD編)。\n\n出典:\nhttps://developer.android.com/studio/test/managed-devices\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #CICD",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "CI/CD",
+    "Gradle Managed Devices",
+    "エミュレータ",
+    "テスト",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

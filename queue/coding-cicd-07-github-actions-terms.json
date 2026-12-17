@@ -1,0 +1,17 @@
+{
+  "video": "videos/coding/cicd-07-github-actions-terms.mp4",
+  "title": "workflow・job・step・runner|1分コーディング解説 #41",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第41回です(CI/CD編)。\n\n出典:\nhttps://docs.github.com/en/actions/get-started/understand-github-actions\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #CICD",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "CI/CD",
+    "GitHub Actions",
+    "workflow",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}
