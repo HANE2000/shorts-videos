@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/robust-09-testable-design.mp4",
+  "title": "テストしやすい形は、壊れにくい形|1分コーディング解説 #59",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第59回です(堅牢性の設計編)。\n\n出典:\nhttps://developer.android.com/training/dependency-injection/hilt-testing\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #設計",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "アーキテクチャ",
+    "依存性注入",
+    "Hilt",
+    "テスト",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/perf-19-load-bitmaps.mp4",
+  "title": "画像は表示する大きさで読む|1分コーディング解説 #75",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第75回です(パフォーマンス編)。\n\n出典:\nhttps://developer.android.com/topic/performance/graphics/load-bitmap\nhttps://developer.android.com/develop/ui/compose/graphics/images/optimization\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "Bitmap",
+    "画像",
+    "Coil",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/perf-14-app-startup-library.mp4",
+  "title": "起動時の初期化を1つにまとめる|1分コーディング解説 #70",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第70回です(パフォーマンス編)。\n\n出典:\nhttps://developer.android.com/topic/libraries/app-startup\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "App Startup",
+    "起動時間",
+    "初期化",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

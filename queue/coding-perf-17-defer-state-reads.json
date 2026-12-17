@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/perf-17-defer-state-reads.mp4",
+  "title": "状態を読むのは遅いほどいい|1分コーディング解説 #73",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第73回です(パフォーマンス編)。\n\n出典:\nhttps://developer.android.com/develop/ui/compose/performance/bestpractices\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "Jetpack Compose",
+    "再コンポーズ",
+    "derivedStateOf",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

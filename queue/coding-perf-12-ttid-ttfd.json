@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/perf-12-ttid-ttfd.mp4",
+  "title": "起動の速さには2つの時刻がある|1分コーディング解説 #68",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第68回です(パフォーマンス編)。\n\n出典:\nhttps://developer.android.com/topic/performance/launch-time\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "起動時間",
+    "TTID",
+    "TTFD",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

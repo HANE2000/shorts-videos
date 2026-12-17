@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/robust-01-error-in-ui-state.mp4",
+  "title": "エラーも画面の状態の1つ|1分コーディング解説 #51",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第51回です(堅牢性の設計編)。\n\n出典:\nhttps://developer.android.com/jetpack/guide/ui-layer\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #設計",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "アーキテクチャ",
+    "UI状態",
+    "エラー処理",
+    "ViewModel",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

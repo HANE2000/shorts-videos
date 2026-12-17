@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/perf-08-apk-analyzer.mp4",
+  "title": "何が重いかはAPK Analyzerで見る|1分コーディング解説 #64",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第64回です(パフォーマンス編)。\n\n出典:\nhttps://developer.android.com/studio/debug/apk-analyzer\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "APK Analyzer",
+    "アプリサイズ",
+    "Android Studio",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/perf-20-memory-leaks.mp4",
+  "title": "メモリリークの見つけ方|1分コーディング解説 #76",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第76回です(パフォーマンス編)。\n\n出典:\nhttps://developer.android.com/topic/performance/memory-leaks\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "メモリリーク",
+    "Memory Profiler",
+    "LeakCanary",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

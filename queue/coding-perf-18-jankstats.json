@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/perf-18-jankstats.mp4",
+  "title": "カクつきがどの画面で起きたかを記録する|1分コーディング解説 #74",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第74回です(パフォーマンス編)。\n\n出典:\nhttps://developer.android.com/studio/profile/jankstats\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "JankStats",
+    "ジャンク",
+    "計測",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

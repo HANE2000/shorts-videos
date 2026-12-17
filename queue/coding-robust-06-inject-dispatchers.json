@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/robust-06-inject-dispatchers.mp4",
+  "title": "Dispatcherは外から渡す|1分コーディング解説 #56",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第56回です(堅牢性の設計編)。\n\n出典:\nhttps://developer.android.com/kotlin/coroutines/coroutines-best-practices\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #設計",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "アーキテクチャ",
+    "コルーチン",
+    "Dispatcher",
+    "テスト",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

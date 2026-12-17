@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/perf-22-batch-network.mp4",
+  "title": "通信はまとめて送る|1分コーディング解説 #78",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第78回です(パフォーマンス編)。\n\n出典:\nhttps://developer.android.com/training/connectivity/network-access-optimization\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #パフォーマンス",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "パフォーマンス",
+    "ネットワーク",
+    "バッテリー",
+    "通信の最適化",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}

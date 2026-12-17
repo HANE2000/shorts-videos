@@ -1,0 +1,18 @@
+{
+  "video": "videos/coding/robust-02-offline-first.mp4",
+  "title": "画面は端末の中のデータだけを読む|1分コーディング解説 #52",
+  "description": "Androidアプリ開発の基本を、1本1概念・約1分で確かめ直すシリーズの第52回です(堅牢性の設計編)。\n\n出典:\nhttps://developer.android.com/topic/architecture/data-layer/offline-first\n\n音声:HTS Voice \"Mei\"(MMDAgent Project Team / 名古屋工業大学)CC BY 3.0 https://creativecommons.org/licenses/by/3.0/\n\n#Android #Kotlin #設計",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "アーキテクチャ",
+    "オフラインファースト",
+    "データ層",
+    "Room",
+    "Android開発",
+    "1分コーディング解説"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": false
+}
